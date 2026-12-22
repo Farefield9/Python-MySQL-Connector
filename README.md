@@ -1,3 +1,3 @@
 # Python-MySQL-Connector
 
-Connect python with MySQL.
+Connect python with MySQL
